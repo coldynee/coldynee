@@ -1,72 +1,45 @@
-<h1 align="center">Привет, я Никита Морозов 👋</h1>
+# Никита Морозов
+Software Engineer | Java Backend & iOS Developer
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=007AFF&center=true&vCenter=true&width=435&lines=iOS-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA;%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D0%B5%D0%BB%D1%8C+ResumeHub;%D0%9F%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%BD%D0%BE+%D1%83%D1%87%D1%83%D1%81%D1%8C;%D0%98%D1%89%D1%83+%D1%81%D1%82%D0%B0%D1%80%D1%82%D0%B5+%D0%B2+iOS](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=007AFF&center=true&vCenter=true&width=435&lines=iOS-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA;%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D0%B5%D0%BB%D1%8C+ResumeHub;%D0%9F%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%BD%D0%BE+%D1%83%D1%87%D1%83%D1%81%D1%8C;%D0%98%D1%89%D1%83+%D1%81%D1%82%D0%B0%D1%80%D1%82+%D0%B2+iOS" alt="Typing SVG" />
-</p>
+Разработчик программного обеспечения с опытом создания полноценных продуктов от мобильной части до серверной логики. Специализируюсь на проектировании надежных REST API на Java (Spring Boot) и разработке нативных iOS-приложений (Swift). 
 
----
-
-## 👨‍💻 О себе
-
-Начинающий iOS-разработчик с полным циклом создания приложения в портфолио. Разрабатываю и поддерживаю проект **ResumeHub** — платформу для публикации резюме и поиска работы.
-
-Самостоятельно проектирую архитектуру (**MVVM+Coordinator**), интегрирую **Firebase**, реализую аутентификацию и отправку email-кодов через собственный **SMTP-клиент** (без сторонних SDK).
-
-🎯 **Цель:** найти Junior-позицию, где смогу решать реальные задачи, быстро расти и приносить пользу. <a href="https://hh.ru/resume/98a60735ff1063afb40039ed1f4c62676e7945?from=share_ios">Резюме</a>
+В работе делаю упор на чистую архитектуру, покрытие кода тестами (Unit и Integration) и оптимизацию запросов к базе данных. Понимание полного цикла разработки позволяет мне проектировать API, которые эффективны на сервере и удобны в использовании на клиенте. Понимаю полный цикл разработки (Java/Spring, iOS), что помогает мне быстро находить корневые причины проблем в продакшене, анализировать логи и писать исчерпывающие баг-репорты. Интересуюсь стабильностью приложений и процессами технической эксплуатации.
 
 ---
 
-## 🛠 Ключевые навыки
+## Технический стек
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white" />
-  <img src="https://img.shields.io/badge/UIKit-2396F3?style=for-the-badge&logo=uikit&logoColor=white" />
-  <img src="https://img.shields.io/badge/SnapKit-FF9E0F?style=for-the-badge&logo=snapkit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Combine-FF4785?style=for-the-badge&logo=combine&logoColor=white" />
-  <img src="https://img.shields.io/badge/MVVM-007AFF?style=for-the-badge&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/Coordinator-4B0082?style=for-the-badge&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-  <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=rest&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
+**Backend:** Java 21, Spring Boot, Spring Data JPA, PostgreSQL, Docker, Testcontainers, JUnit 5, Mockito.
+
+**Mobile (iOS):** Swift, UIKit, Combine, MVVM + Coordinator, Firebase.
+
+**Инструменты:** Git, REST API, Postman, Swagger/OpenAPI.
 
 ---
 
-## 📱 Мой главный проект
+## Проекты
 
-### [ResumeHub](https://github.com/coldynee/ResumeHub)
+### [ReservationApp](https://github.com/coldynee/ReservationsApp) 
+*Java Backend*
 
-Платформа для публикации резюме и поиска работы.
+REST API для управления бронированиями помещений.
+- Строгое разделение слоев: использование Java 21 `record` для DTO, сущности базы данных инкапсулированы и не передаются в контроллер.
+- Оптимизирована проверка пересечения временных интервалов через кастомные JPQL-запросы (исключена неэффективная выгрузка всех записей в память приложения).
+- Реализована глобальная обработка исключений через `@ControllerAdvice` для стандартизации HTTP-ответов.
+- Покрытие интеграционными тестами с использованием Testcontainers (поднятие реального PostgreSQL) и модульными тестами на Mockito.
 
-**Ключевые возможности:**
-- ✅ Регистрация и вход (логин/пароль + одноразовый код на email)
-- ✅ Восстановление пароля с генерацией нового
-- ✅ Firebase Firestore для хранения пользователей
-- ✅ Собственный SMTP-клиент (без сторонних SDK)
-- ✅ Анимированный Launch Screen
-- ✅ Локализация (русский / английский)
-- ✅ Светлая и тёмная темы
+### [ResumeHub](https://github.com/coldynee/ResumeHub) 
+*iOS Development*
 
-**Архитектура:** MVVM + Coordinator, Combine, UIKit (SnapKit)
-
----
-
-## 📫 Контакты
-
-<p align="center">
-  <a href="https://t.me/coldynee">
-    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
-  </a>
-  <a href="mailto:coldynee@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/coldynee">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+Полноценное, готовое к использованию приложение для публикации резюме и поиска работы.
+- **Реализованный функционал:** встроенный чат между пользователями, система аутентификации, полный цикл публикации и поиска резюме.
+- **UI/UX:** полная поддержка светлой и темной цветовых схем, адаптивная верстка, локализация интерфейса (RU/EN).
+- **Архитектура:** MVVM + Coordinator, реактивное программирование на Combine.
+- **Интеграции:** Firebase Firestore для хранения данных, SMTP-клиент для отправки email кодов подтверждения.
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=coldynee&style=flat-square&color=007AFF" alt="Profile views" />
-</p>
+## Контакты
+
+- **Email:** [coldynee@gmail.com](mailto:coldynee@gmail.com)
+- **Telegram:** [@coldynee](https://t.me/coldynee)
